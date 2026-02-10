@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  background-color: #fff;
+}
+
+/* display: flex is used to make a flexible layout context for the children.
+align-items is used so it can align the items vertically within the container without relying on fixed heights or positioning*/
+.container {
+  max-width: 1528px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+}
+
+/*because flexbox? man idk*/
+.site-header {
+  background-color: #0a4f73;
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+/*display: flex creates a row-based layout for the team cards.*/
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+/*flex-direction: row is used so that the team cards dont turn vertical*/
+.team-card {
+  background-color: #d3d3d3;
+  padding: 24px;
+  width: calc(25% - 18px);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.plan-grid {
+  display: flex;
+  gap: 24px;
+}
+
+.plan-card {
+  background-color: #d3d3d3;
+  padding: 32px;
+  width: calc(33.333% - 16px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.plan-card ul {
+  margin-bottom: 24px;
+}
+
+.plan-card li {
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: 700;
+  color: #0a4f73;
+}
+
+.site-footer {
+  background-color: #0a4f73;
+  margin-top: 64px;
+}
+
+.site-footer p,
+.site-footer cite {
+  color: #fff;
+  display: block;
+  margin-bottom: 8px;
+}
